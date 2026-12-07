@@ -7,6 +7,24 @@ Here is a features section for your README, based on the v1.2.0 to v1.6.0 releas
 v1.6.0 hasn't been compiled or run yet, so test the UI and SSL features before you publish those
 claims.
 
+
+
+---------------------------------
+Release v1.7.0
+=================================
+
+Recent updates focus on improving PHP version management and platform compatibility. Bulk PHP
+versions can now be handled with extensions, and wrong-platform checks have been added.
+
+Several web-server and Windows issues were addressed. Apache and Nginx build failures on Linux and
+macOS were fixed, along with phpMyAdmin’s Windows FastCGI URI parsing issue and the Apache “httpd
+was not found” error.
+
+Other fixes improve reliability across the app: missing-library checks now cover Apache and Nginx,
+the Modules folder loading error was fixed, runtime downloads were improved, and an issue causing
+MySQL to exit with code 1 was addressed. The default welcome page was also updated.
+
+
 ## ✨ Dashboard UI
 
 <table>
