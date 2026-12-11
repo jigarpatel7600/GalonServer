@@ -1,0 +1,24 @@
+---------------------------------
+Release v1.8.0
+=================================
+Any problem shows in a dialog and in launch.log next to the launcher. A new make-universal-zip.sh
+builds the zip with the right permissions.
+
+AppImage: the README says the AppImage is built for arm64 only. An x64 PC can't run an arm64
+AppImage, and the error is only "cannot execute binary file". package.sh can build either
+architecture, but your workflow has to ask for appimage for x64, and I couldn't see it to change it.
+I changed package.sh so the AppImage start-up script runs the same checks and writes a log to ~
+/.local/state/galonserv-pro/launch.log. The built file is also marked executable.
+Silent start-up crash: on Linux the app now writes ~/galonserv-startup-error.log if it fails before
+the first window opens.
+
+What you need to do
+
+x64 AppImage: add an x64 AppImage build to your workflow: package.sh x64 <version> <bundle> <out>
+appimage.
+Universal zip: have the workflow call make-universal-zip.sh <version> <x64-bundle> <
+arm64-bundle> <out>.
+File permissions: after downloading an AppImage in a browser, run chmod +x on it.
+Virtual machines: if the window never appears, try GALONSERV_SOFTWARE_RENDER=1 ./galonserv-pro.sh.
+
+---------------------------------
