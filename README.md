@@ -3,26 +3,30 @@
 GalonServer Pro is a portable development environment that automates your workflow, runs
 lightning-fast, and helps you maximize productivity anywhere.
 
-Here is a features section for your README, based on the v1.2.0 to v1.6.0 release notes. Note that
-v1.6.0 hasn't been compiled or run yet, so test the UI and SSL features before you publish those
-claims.
-
-
+Here is a features section for your README.
 
 ---------------------------------
-Release v1.7.0
+Latest Release v1.11.0
 =================================
 
-Recent updates focus on improving PHP version management and platform compatibility. Bulk PHP
-versions can now be handled with extensions, and wrong-platform checks have been added.
 
-Several web-server and Windows issues were addressed. Apache and Nginx build failures on Linux and
-macOS were fixed, along with phpMyAdmin’s Windows FastCGI URI parsing issue and the Apache “httpd
-was not found” error.
+## Linux CLI Documentation
 
-Other fixes improve reliability across the app: missing-library checks now cover Apache and Nginx,
-the Modules folder loading error was fixed, runtime downloads were improved, and an issue causing
-MySQL to exit with code 1 was addressed. The default welcome page was also updated.
+| Guide | Description |
+|-------|-------------|
+| [Command Line Guide](cli_guide.md) | Install and use the `galonserv-pro` command line tool on Linux. |
+| [Command Reference](cli_guide.md#4-command-reference) | Full list of commands, options, and exit codes. |
+| [Running as a Service (systemd)](cli_guide.md#6-running-galonserv-as-a-service-systemd) | Start Galonserv automatically at boot. |
+| [Ports and Domains](cli_guide.md#7-ports-and-domains) | Default ports, protected ports, and domain setup. |
+| [Troubleshooting](cli_guide.md#11-troubleshooting) | Common error messages and how to fix them. |
+
+## Quick Links
+
+- [Install the CLI](cli_guide.md#2-installing-the-package)
+- [Quick start on a server](cli_guide.md#3-quick-start-on-a-server)
+- [Where files are stored](cli_guide.md#8-where-files-are-stored)
+
+
 
 
 ## ✨ Dashboard UI
@@ -76,7 +80,7 @@ to keep the list clear.
   settings dialog for common options, plus a box for custom directives. PHP settings such as memory
   limit, upload sizes and execution time are also available.
 
-### Websites and PHP
+### Websites - PHP and NodeJs, Angular etc. 
 
 Create and run PHP sites with a single click, using built-in templates for popular frameworks.
 
@@ -127,7 +131,7 @@ Protect your work with scheduled backups saved as zip files.
   monthly schedule. Old backups are cleaned up automatically, and only zips created by Galonserv Pro
   are deleted.
 
-### Phpmyadmin
+### Multiple Phpmyadmin and Database
 
 Galonserv Pro offers three phpMyAdmin versions, so you can match your PHP version.
 
